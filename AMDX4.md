@@ -138,6 +138,7 @@ first
 
 - IntelliJ Community
 - Gradle
+
 unzip to ~/Applications
 
 

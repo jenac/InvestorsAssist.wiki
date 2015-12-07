@@ -135,3 +135,9 @@ To use eclipse for nodejs project, remember run
 nvm use *** 
 ```
 first
+
+- IntelliJ Community
+- Gradle
+unzip to ~/Applications
+
+
